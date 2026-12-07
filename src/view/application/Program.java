@@ -1,4 +1,4 @@
-package application;
+package view.application;
 
 import java.util.Locale;
 import java.util.Scanner;
@@ -14,7 +14,7 @@ public class Program {
 		Scanner sc = new Scanner(System.in);
 
 		try {
-			
+
 			System.out.println("Enter account data");
 			System.out.print("Number: ");
 			int number = sc.nextInt();
@@ -35,7 +35,7 @@ public class Program {
 			System.out.print("Enter amount for withdraw: ");
 			ac.withdraw(sc.nextDouble());
 
-			System.out.println("New balance: " + ac.getBalance());
+			System.out.println("New balance: $ " + String.format("%.2f", ac.getBalance()));
 
 		} catch (DomainException e) {
 
@@ -46,7 +46,7 @@ public class Program {
 			System.out.println("Unexpected error");
 
 		}
-		
+
 		sc.close();
 	}
 }
